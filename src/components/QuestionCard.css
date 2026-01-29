@@ -1,0 +1,12 @@
+.question-card{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));padding:12px;border-radius:12px;box-shadow:0 6px 22px rgba(0,0,0,0.6);width:360px;max-width:90%;text-align:center}
+.question{font-size:0.95em;margin-bottom:6px}
+.symbol-display{font-size:2.4rem;font-weight:800;color:#00ffd6;margin:4px 0;text-shadow:0 0 8px rgba(0,255,214,0.15)}
+.options{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.option{background:#1a2536;border:2px solid rgba(0,198,255,0.15);padding:14px 12px;border-radius:10px;color:#fff;cursor:pointer;font-weight:700;font-size:0.85em;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease,filter .14s ease;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:70px}
+.option:hover{transform:translateY(-8px) scale(1.04);box-shadow:0 18px 40px rgba(0,198,255,0.25);background-color:#0d4a8f;filter:brightness(1.05)}
+.option:focus{outline:3px solid rgba(0,255,214,0.12);outline-offset:4px}
+.option.correct{background:linear-gradient(90deg,#4caf50,#2e7d32)}
+.option.wrong{background:linear-gradient(90deg,#f44336,#b71c1c)}
+.feedback{margin-top:12px;font-weight:700}
+
+@media(max-width:480px){.symbol-display{font-size:2.4rem}}
